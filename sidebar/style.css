@@ -1,0 +1,133 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f1f5f8;
+        }
+
+        /* Toggle Button */
+        .sidebar-toggle {
+            position: fixed;
+            top: 2rem;
+            right: 3rem;
+            font-size: 2rem;
+            background: transparent;
+            border: none;
+            color: #49a6e9;
+            cursor: pointer;
+            transition: color 0.3s;
+            z-index: 1;
+        }
+
+        .sidebar-toggle:hover {
+            color: #102a42;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 400px;
+            height: 100%;
+            background: white;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            row-gap: 1rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease-in-out;
+            transform: translateX(-100%);
+        }
+
+        /* Show Sidebar Class */
+        .show-sidebar {
+            transform: translateX(0);
+        }
+
+        /* Sidebar Header */
+        .sidebar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+        }
+
+        .logo {
+            height: 40px;
+        }
+
+        .close-btn {
+            font-size: 1.75rem;
+            background: transparent;
+            border: none;
+            color: #bb2525;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .close-btn:hover {
+            color: #e66b6b;
+            transform: rotate(90deg);
+        }
+
+        /* Links */
+        .links {
+            list-style: none;
+        }
+
+        .links a {
+            display: block;
+            font-size: 1.5rem;
+            text-transform: capitalize;
+            padding: 1rem 1.5rem;
+            color: #617d98;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .links a:hover {
+            background: #f1f5f8;
+            color: #49a6e9;
+            padding-left: 2rem;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding-bottom: 2rem;
+            list-style: none;
+        }
+
+        .social-icons a {
+            font-size: 1.5rem;
+            color: #49a6e9;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #102a42;
+        }
+
+        /* Overlay */
+        .sidebar-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            visibility: hidden;
+            opacity: 0;
+            transition: all 0.3s;
+        }
+
+        .show-overlay {
+            visibility: visible;
+            opacity: 1;
+        }

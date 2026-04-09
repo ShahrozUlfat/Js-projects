@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f1f5f8;
+    color: #102a42;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 80vw;
+    max-width: 620px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.underline {
+    width: 6rem;
+    height: 0.25rem;
+    background: #49a6e9;
+    margin: 0 auto 2rem;
+}
+
+.review {
+    background: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.img-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1.5rem;
+    position: relative;
+}
+
+.img-container::before {
+    content: '';
+    width: 100%;
+    height: 100%;
+    background: #49a6e9;
+    position: absolute;
+    top: -0.25rem;
+    right: -0.5rem;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+#person-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#author {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+#job {
+    color: #49a6e9;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    margin-bottom: 0.75rem;
+}
+
+#info {
+    color: #617d98;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.button-container {
+    margin-bottom: 1rem;
+}
+
+.prev-btn, .next-btn {
+    background: transparent;
+    border: none;
+    color: #8bcbf9;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin: 0 1rem;
+    transition: color 0.3s;
+}
+
+.prev-btn:hover, .next-btn:hover {
+    color: #49a6e9;
+}
+
+.random-btn {
+    background: #ebf7ff;
+    color: #49a6e9;
+    border: 2px solid #49a6e9;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: capitalize;
+}
+
+.random-btn:hover {
+    background: #49a6e9;
+    color: white;
+}
